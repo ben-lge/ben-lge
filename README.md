@@ -10,7 +10,7 @@ Chaque dépôt possède sa propre documentation et ses informations détaillées
 
 🇬🇧 About
 
-Welcome to my space!
+Welcome to my space !
 Here you'll find a collection of my personal projects, experiments and developments across various areas of computing.
 Each repository includes its own documentation and detailed information.
 
